@@ -1,1 +1,0 @@
-[Sprint Planning](https://docs.google.com/spreadsheets/d/13piBYkdEowc_jnZAUXDNS-g24HzXXqmJ2jnFvoH3JMg/edit?gid=0#gid=0)
