@@ -59,7 +59,7 @@
 > 2. Plan for the submission of sprint 1.
 
 
-# **<Group3_Sprint1_meeting#2_September-19>**
+# **<Group3_Sprint1_meeting#2_September-26>**
 ***
 
 **Time:** 6:30 pm-8:10 pm
