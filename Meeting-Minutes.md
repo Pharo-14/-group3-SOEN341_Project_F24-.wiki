@@ -4,13 +4,18 @@
 Date: September 19, 2024
 
 **Chair**: Mridul
+
 **Participants**: Mridul, Youssef, David, Sitherankan, Paul, Aryan
 
 **Decision items**:
 \-Set up our GitHub for the project
+
 \-Described the problem and divided the roles:
+
 Task Breakdown and user stories: Mridul and Aryan
+
 ReadMe: Paul and Sitherankan
+
 Front-end: Youssef
 Back-end: David
 Meeting Minutes: Mridul
