@@ -1,4 +1,4 @@
-**<Group3_Sprint1_meeting#0_September-19>**
+# **<Group3_Sprint1_meeting#0_September-19>**
 ***
 **Time:** 4:30 pm-5:30 pm
 
@@ -20,7 +20,7 @@
 
 
 
-**<Group3_Sprint1_meeting#1_September-19>**
+# **<Group3_Sprint1_meeting#1_September-19>**
 ***
 
 **Time:** 6:30 pm-8:10 pm
