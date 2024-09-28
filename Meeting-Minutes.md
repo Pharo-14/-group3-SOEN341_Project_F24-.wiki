@@ -10,6 +10,7 @@
 **Decision items**:
 > 1. Set up our GitHub for the project
 > 2. Described the problem and divided the roles:
+
          * Task Breakdown and user stories: Mridul and Aryan
 
          * ReadMe: Paul and Sitherankan
