@@ -1,5 +1,29 @@
-**<Group3_Sprint1_meeting#1_September-19>**
+**<Group3_Sprint1_meeting#0_September-19>**
+***
+**Time:** 4:30 pm-5:30 pm
 
+**Date:** September 19, 2024
+
+**Chair**: Mridul
+
+**Participants**: Mridul, Youssef, David, Sitherankan, Paul, Aryan
+
+**Discussion item:**
+> 1. Introduction of the team
+> 2. Going over the project as a group
+> 3. Brainstorming ideas for the website
+> 4. Noting questions to ask the TA during the lab
+
+**Next meeting agenda**:
+> 1. Creating a GitHub.
+> 2. Start working on the submission for Sprint 1.
+
+
+
+**<Group3_Sprint1_meeting#1_September-19>**
+***
+
+**Time:** 6:30 pm-8:10 pm
 
 **Date:** September 19, 2024
 
