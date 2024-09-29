@@ -2,11 +2,11 @@
 
 ## Sitherankan 
 ***
-19/09-29/09-Worked on the GitHub, setting up the files and the Wiki 
-19/09- Started the ReadMe file with Paul -0.5h
-24/09- Updated the ReadMe file -0.25h
-25/09- Started working on the Sprint Planning, setting up the Excel sheet-
-28/09- Managed the GitHub, wrote all the Wiki Pages and the Sprint 1 file-     
+* 19/09-29/09-Worked on the GitHub, setting up the files and the Wiki 
+* 19/09- Started the ReadMe file with Paul -0.5h
+* 24/09- Updated the ReadMe file -0.25h
+* 25/09- Started working on the Sprint Planning, setting up the Excel sheet-
+* 28/09- Managed the GitHub, wrote all the Wiki Pages and the Sprint 1 file-     
 ## Paul
 ***
 
