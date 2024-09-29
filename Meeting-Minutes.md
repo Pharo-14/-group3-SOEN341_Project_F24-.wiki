@@ -69,3 +69,18 @@
 **Chair**: Mridul
 
 **Participants**: Mridul, Youssef, David, Sitherankan, Paul, Aryan
+
+**Decision items**:
+> 1. Progress Update:
+The user stories and task breakdowns were decided and put on the GitHub project.
+The ReadMe file for the project was finalized.
+The Sprint plan was also devised based on the story points of our user stories.
+Youssef began working on the front-end components and David set up the back-end structure.
+
+**Discussion items**:
+> 1. Challenges: We discussed the challenges that were being faced by different team members in their tasks and how we could collaborate better with each other.
+
+**Next meeting agenda**:
+> 1. Review the progress of the project.
+> 2. Review the requirements of the next sprint.
+> 3. Revision of previous code as a team to check any improvements that could have been made.
