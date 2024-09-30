@@ -57,12 +57,16 @@ Total Hours: 20 hours
 
 
 
-
-
 ## Youssef
+* **24/09**: Linking VScode with the GitHub repository to be able to commit, pull and push directly from the remote repo in VScode into GitHub. (2 hours)
+* **25/09**: Setting up backend using node.js and Firbase (4 hours)
+* **26/09**: Installing react and npm, creating the web app using react and pushing it to the Github repository (2 hours)
+* **27/09**: Install Axios (for HTTP Requests) In the React app directory (1 hours)
+* **28/09**: creating login page using react.js(3 hours)
+* **29/09**: Working with David on the back-end and linking the front end to the back end (4 hours) 
+* **29/09**: Updated the GitHub wiki with my contribution (1 hours)
 
-
-
+Total hours: 17 hours
 
 
 
