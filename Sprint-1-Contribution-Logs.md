@@ -1,9 +1,10 @@
 ●	Detailed log of each team member's contribution including time spent on each activity (document)
 
 ## Sitherankan 
-
+### Summary:
 * 19/09-29/09-Worked on GitHub, setting up the files and the Wiki, worked on sprint planning -> overall time 
               spent= 15h
+### Breakdown:
 * 19/09- Started the ReadMe file with Paul -0.5h
 * 24/09- Updated the ReadMe file and Documented and organized the meeting minutes for the first meeting-0.5h
 * 25/09- Started working on the Sprint Planning, setting up the Excel sheet.-1h
