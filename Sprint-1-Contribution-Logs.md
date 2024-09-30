@@ -46,7 +46,13 @@
 
 
 ## David
+* 24/09: Linking VScode with the GitHub repository to be able to commit, pull and push directly from VScode (2 hours)
+* 25/09: Setting up backend using node.js and Firbase (3-4 hours)
+* 26/09: Setting user authentication and database storage using firebase (2-3 hours)
+* 27/09: Testing backend ability to receive user requests from the host such as emails and passwords through access tokens (3 hours)
+* 28/09: Hosting Node.js server on Render with automatic HTTPS, free custom domains, and automatic deployments from GitHub (4 hours)
 
+Total Hours: 16 hours 
 
 
 
