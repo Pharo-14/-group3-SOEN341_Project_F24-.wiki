@@ -22,7 +22,21 @@
 
 
 ##  Aryan
+**Tasks and Activities:**
+* 11/09: Organized and led the initial group meeting to form the team and define the project scope. (2 hours)
+* 12/09: Co-developed initial user stories and task breakdowns with Mridul. (1.5 hours)
+* 14/09: Clarified front-end and back-end requirements with Youssef and David. (1.5 hours)
+* 16/09: Reviewed progress and adjusted task assignments. (1 hour)
+* 18/09: Prepared the agenda for the upcoming group meeting. (1 hour)
+* 19/09: Led a group meeting to assess progress and discuss challenges. (2 hours)
+* 20/09: Worked on GitHub setup and project documentation with Sitherankan. (2 hours)
+* 22/09: Assisted in troubleshooting integration issues. (1 hour)
+* 24/09: Updated the GitHub Wiki with the latest project documentation. (1 hour)
+* 26/09: Led a major group meeting to finalize Sprint 1 tasks and logs. (3 hours)
+* 28/09: Reviewed all tasks completed during Sprint 1 and ensured accurate documentation. (2 hours)
+* 29/09: Finalized and submitted the comprehensive contribution log. (1.5 hours)
 
+* Total Hours Spent: 20 hours
 
 
 
