@@ -15,12 +15,14 @@
 * 28/09- Learned and managed GitHub, and wrote all the Wiki Pages ensuring they presented the essential information for 
          the Sprint 1 file.-3h 
 * 29/09- Updated the Sprint planning with new tasks about verification, created new labels, new milestones worked more on the GitHub - 3h
+
 ## Paul
-
-
-
-
-
+* 19/09- Started the ReadMe file with Sitherankan. (0.5 h)
+* 26/09- Started working on the Sprint Planning. (1.5 h)
+* 27/09- Worked on the Sprint Planning by adding the description of some of the Task and User Stories in the Excel sheet. (4 h)
+* 28/09- Worked on the Sprint Planning by adding the risk to every Task and User Stories in the Excel sheet. (4 h)
+* 29/09- Worked on the Sprint Planning by adding Difficulty Level, Priority, Owner, Status and Due Date for the first sprint. Also worked on adding the description and risk to the new task that Sitherankan made. (4 h)
+Time Spent: 14 hours
 
 ##  Aryan
 **Tasks and Activities:**
