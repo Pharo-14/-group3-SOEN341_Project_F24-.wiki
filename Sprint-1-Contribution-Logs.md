@@ -22,6 +22,7 @@
 * 27/09- Worked on the Sprint Planning by adding the description of some of the Task and User Stories in the Excel sheet. (4 h)
 * 28/09- Worked on the Sprint Planning by adding the risk to every Task and User Stories in the Excel sheet. (4 h)
 * 29/09- Worked on the Sprint Planning by adding Difficulty Level, Priority, Owner, Status and Due Date for the first sprint. Also worked on adding the description and risk to the new task that Sitherankan made. (4 h)
+
 Time Spent: 14 hours
 
 ##  Aryan
