@@ -84,3 +84,27 @@ Youssef began working on the front-end components and David set up the back-end 
 > 1. Review the progress of the project.
 > 2. Review the requirements of the next sprint.
 > 3. Revision of previous code as a team to check any improvements that could have been made.
+
+# **<Group3_Sprint1_meeting#3_October-20>**
+***
+**Time:** 3:00 pm - 4:30 pm
+**Date:** October 20, 2024
+**Chair:** Mridul
+**Participants:** Mridul, Youssef, David, Sitherankan, Paul, Aryan
+**Decision Items**
+### Progress Review:
+>1.Reviewed the work completed in the sprint so far.
+>2.We shared updates on front-end components, noting which screens were implemented and any pending UI tasks.
+>3.David provided an update on the back-end setup, including database setup completed and areas requiring additional work.
+### Sprint Planning for Next Steps:
+>1.Finalized the remaining tasks for this sprint based on current progress.
+>2.Adjusted story points for some tasks to better align with the time estimates based on ongoing work.
+**Discussion Items**
+### Division of work:
+>1.Conducted a group code review of implemented features and assigned Mridul to work on student dashboard and Sitherankan and Paul to work on instructor dashboard.
+### Identified Challenges:
+>1.Discussed challenges in integrating front-end with back-end components. 
+**Next Meeting Agenda**
+### Progress Check:
+>1.Assess remaining tasks and ensure completion by the end of the sprint.
+>2.Review user stories for the upcoming sprint and begin task breakdown.
