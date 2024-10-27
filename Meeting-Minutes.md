@@ -110,3 +110,21 @@ Youssef began working on the front-end components and David set up the back-end 
 **Next Meeting Agenda**
 > 1. Assess remaining tasks and ensure completion by the end of the sprint.
 > 2. Review user stories for the upcoming sprint and begin task breakdown.
+
+# **<Group3_Sprint1_meeting#3_October-24>**
+***
+
+**Time:** 6:30 pm-7:30 pm
+
+**Date:** October 24, 2024
+
+**Chair**: Mridul
+
+**Participants**: Mridul, Youssef, David, Sitherankan, Paul, Aryan
+
+**Discussion items**:
+> 1. Feedback on Implementation:Shared feedback on the initial implementation of the authentication and team management features and highlighted areas where additional testing may be needed to ensure system reliability.
+> 2. Challenges Faced:Discussed difficulties encountered in connecting the team management interface with the database, especially with dynamically updating team information.
+
+**Next meeting agenda**:
+> 1. Testing and Debugging:Initiate a focused testing session for any Sprint 1 features needing additional debugging.
