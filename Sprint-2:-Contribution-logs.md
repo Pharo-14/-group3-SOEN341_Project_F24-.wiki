@@ -24,6 +24,6 @@ Total hours: 10 hours
 * **17/10**: Setting up supabase for the backend and database instead of firebase and mango db to make it easier to implement and creating project on supabase. (2 hours)
 * **24/10**: Improving sign up and log in page layout and making it more modern and professional. (3 hours)
 * **26/10**: Connecting Instructor dashboard with the database (3 hours)
-* **27/10**: Improving the instructor dashboard layout to make it more professional (4 hours)
+* **27/10**: Improving the instructor dashboard layout to make it more professional and adding more features to the frontend(4 hours)
 
 Total hours: 12 hours
