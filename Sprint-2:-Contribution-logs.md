@@ -7,3 +7,29 @@
 * **22/10**: Working on instructor and student dashboard and setting up the user context to share data that can be considered “global” for a tree of React components, such as the current authenticated user and their role. (4 hours)
 
 Total Hours: 15 hours 
+
+
+
+
+##Midul
+
+
+
+
+##Paul 
+
+
+
+
+
+##Youssef
+
+
+
+
+##Aryan 
+
+
+
+
+##Sitherankan
