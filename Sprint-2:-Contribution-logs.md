@@ -25,6 +25,5 @@ Total hours: 10 hours
 * **24/10**: Improving sign up and log in page layout and making it more modern and professional. (3 hours)
 * **26/10**: Connecting Instructor dashboard with the database (3 hours)
 * **27/10**: Improving the instructor dashboard layout to make it more professional (4 hours)
-* **27/10**: Organizing code files to make it easier to navigate through it (1 hour)
 
-Total hours: 13 hours
+Total hours: 12 hours
