@@ -30,24 +30,24 @@ Total hours: 12 hours
 
 ## Aryan Aggarwal (40215476)
 **Tasks and Activities :**
-**October 20th** - Set Up Code Environment:
+* **October 20th** - Set Up Code Environment:
 Downloaded the project code and configured it to run on both my desktop and laptop, resolving any setup issues.
-(1.5 hours)
+ (1.5 hours)
 
-**October 22nd** - Drafted Instructor Dashboard in Figma:
-Created a draft design for the Instructor Dashboard using Figma, aiming for a simpler and more user-friendly interface.
-(2 hours)
+* **October 22nd** - Drafted Instructor Dashboard in Figma:
+ Created a draft design for the Instructor Dashboard using Figma, aiming for a simpler and more user-friendly interface.
+ (2 hours)
 
-**October 24th** - Completed Sprint Planning on Spreadsheet:
-Organized and detailed the sprint tasks on a spreadsheet to improve time management and task execution.
-(2 hours)
+* **October 24th** - Completed Sprint Planning on Spreadsheet:
+ Organized and detailed the sprint tasks on a spreadsheet to improve time management and task execution.
+ (2 hours)
 
-**October 26th** - Explored Project Code:
-Reviewed the codebase to understand its structure and identify areas for improvement.
-(1.5 hours)
+* **October 26th** - Explored Project Code:
+ Reviewed the codebase to understand its structure and identify areas for improvement.
+ (1.5 hours)
 
-**October 28th** - Refined Sprint Strategy:
-Worked on project planning, defining key tasks, and refining the project focus for better team collaboration.
-(2 hours)
+* **October 28th** - Refined Sprint Strategy:
+ Worked on project planning, defining key tasks, and refining the project focus for better team collaboration.
+ (2 hours)
 
 Total hours: 9 hours
