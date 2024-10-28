@@ -18,3 +18,13 @@ Total Hours: 15 hours
 * Created the issues for the user stories and tasks connected to sprint 2. (2 hours)
 
 Total hours: 10 hours
+
+## Youssef (40189020)
+**Tasks and Activities:**
+* **17/10**: Setting up supabase for the backend and database instead of firebase and mango db to make it easier to implement and creating project on supabase. (2 hours)
+* **24/10**: Improving sign up and log in page layout and making it more modern and professional. (3 hours)
+* **26/10**: Connecting Instructor dashboard with the database (3 hours)
+* **27/10**: Improving the instructor dashboard layout to make it more professional (4 hours)
+* **27/10**: Organizing code files to make it easier to navigate through it (1 hour)
+
+Total hours: 13 hours
