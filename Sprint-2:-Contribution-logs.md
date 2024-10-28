@@ -7,3 +7,14 @@
 * **22/10**: Working on instructor and student dashboard and setting up the user context to share data that can be considered “global” for a tree of React components, such as the current authenticated user and their role. (4 hours)
 
 Total Hours: 15 hours 
+
+## Mridul (40279215)
+**Tasks and Activities:**
+* Figured Out connection of VS Code to Git and Github to branch the existing code on Github and push the changes needed to be made in Student and Instructor Dashboard. (1.5 hour)
+* Installed react and connected dependencies to run the code on my machine. (1 hour)
+* Figured out supabase and modified instructor dashboard to view students existing in the database and put them in teams. (2 hour)
+* Created a student dashboard to see the teams that they are put in. (1.5 hour)
+* Worked on the meeting minutes and refined the ideas presented in the two meetings done for sprint 2. (2 hours)
+* Created the issues for the user stories and tasks connected to sprint 2. (2 hours)
+
+Total hours: 10 hours
