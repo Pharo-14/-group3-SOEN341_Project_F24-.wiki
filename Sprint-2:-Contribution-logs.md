@@ -78,7 +78,7 @@ From Paul backend which brought the database to the instructor dashboard.
 * **October 30th** - <br/>
 -Implemented a student dashboard face<br/>
 -Copied the same template of the instruction dashboard so they have the same style<br/>
--Created displayed the data fetched from paul to the student dashboard<br/>
+-Created a display table the data fetched from paul to the student dashboard<br/>
 -Created the peer form (5 rating/a box to write comment as optional/submit button)<br/>
 
 * **October 31th** - <br/>
