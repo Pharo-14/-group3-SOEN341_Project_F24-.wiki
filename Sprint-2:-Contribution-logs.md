@@ -55,10 +55,10 @@ Total hours: 9 hours
 
 ## Sitherankan Sinnappu (40264048)
 
-* **October 22th** - 
+* **October 22th** - <br/>
 Worked on an instructoer dashboard with the basic layout with the student list and the searchbar but it didn't comply properly with the main branch (it was more hardcoded) and i had to restart it from scratch from when i showed on the october 24th.
 
-* **October 28th** - the Frontend
+* **October 28th** - the Frontend<br/>
 From Paul backend which brought the database to the instructor dashboard.<br/>
 -Made a proper table with the data. fetched by Paul<br/>
 -Connected the search bar with the table<br/>
@@ -67,7 +67,7 @@ From Paul backend which brought the database to the instructor dashboard.<br/>
 -Created a pop-out display when clicked on the email shows to the user the students information like their team, their email and userID.<br/>
 -Implemented the search bar 
 
-* **October 29th** - 
+* **October 29th** - <br/>
 From Paul backend which brought the database to the instructor dashboard.
  -Implemented a sidebar that collapses (with no function).<br/>
  -Implemented the logout button which brings the user back to the signup page<br/>
@@ -75,13 +75,13 @@ From Paul backend which brought the database to the instructor dashboard.
  -Worked on the Csv and add team Button (frontend and a little of the backend)<br/>
  -Connected the search bar with the table
 
-* **October 30th** - 
+* **October 30th** - <br/>
 -Implemented a student dashboard face<br/>
 -Copied the same template of the instruction dashboard so they have the same style<br/>
 -Created displayed the data fetched from paul to the student dashboard<br/>
 -Created the peer form (5 rating/a box to write comment as optional/submit button)<br/>
 
-* **October 31th** - 
+* **October 31th** - <br/>
 -Connected the peer form to the student dashboard<br/>
 -Ensured that the peer form can only be sent once<br/>
 -Implemented the confirmation pop up display when submitted<br/>
