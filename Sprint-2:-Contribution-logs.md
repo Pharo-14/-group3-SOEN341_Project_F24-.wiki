@@ -68,7 +68,7 @@ From Paul backend which brought the database to the instructor dashboard.<br/>
 -Implemented the search bar 
 
 * **October 29th** - <br/>
-From Paul backend which brought the database to the instructor dashboard.
+From Paul backend which brought the database to the instructor dashboard.<br/>
  -Implemented a sidebar that collapses (with no function).<br/>
  -Implemented the logout button which brings the user back to the signup page<br/>
  -Implemented the Instructor profile with their informations<br/>
