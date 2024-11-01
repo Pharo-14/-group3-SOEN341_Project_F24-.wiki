@@ -104,9 +104,10 @@ Total Hours: 35 hours
 * **29/10**: - Instructor dashboard create teams: <br/>
 -With Sitherankan's Frontend (with much better view of instructor dashboard), fix the previous function such as (CSV) file upload and student data fetch (from the prototype) <br/>
 -Fix some navigation (from sign in, it will navigate you to instructor dashboard if you are a instructor) <br/>
+-Fix some display (such as displaying the team they are currently in) <br/>
 -Change database set of data to only includes students with their team (and not every user that are created via sign up) <br/>
 -With the better looking instructor dashboard (which will be used from now on and not the prototype), added function to the Create Team button so that it will add a new team to the database <br/>
--From the view on the students, worked on the team assignment (so that it will show which team they are on and whenever the instructor change the team for that student, it will update the database) <br/>
+-From the view on the students, worked on the team assignment dropdown menu(so that it will show which team they are on and whenever the instructor change the team for that student, it will update the database) <br/>
 
 * **October 30th** - Student dashboard user data: <br/>
 -Worked on getting the user own team <br/>
