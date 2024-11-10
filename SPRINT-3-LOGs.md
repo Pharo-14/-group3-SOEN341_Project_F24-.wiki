@@ -1,3 +1,4 @@
+Youssef Yacoub(40189020)
 Tasks and Activities:
 
 8/11: Brainstorming for new features to integrate (1 hour)
