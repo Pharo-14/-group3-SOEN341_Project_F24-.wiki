@@ -11,3 +11,5 @@ Welcome to the -group3-SOEN341_Project_F24- wiki! Please look at the sidebar for
 [Sprint 1: Contribution logs](https://github.com/Yuce-Cybr/-group3-SOEN341_Project_F24-/wiki/Sprint-1-Contribution-Logs)
 
 [Sprint 2: Contribution logs](https://github.com/Yuce-Cybr/-group3-SOEN341_Project_F24-/wiki/Sprint-2:-Contribution-logs)
+
+[Sprint 3: Contribution logs](https://github.com/Yuce-Cybr/-group3-SOEN341_Project_F24-/wiki/Sprint-3:-Contribution-Logs)
