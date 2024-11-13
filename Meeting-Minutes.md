@@ -142,5 +142,5 @@ Youssef began working on the front-end components and David set up the back-end 
 > 2. Issues: Think about how to import a roster in the database while not affecting the users (when someone create an account, the user will be in another database, cannot really import a student in the same database as creating an account because if importing, the student will not have a password upon creating in the user database).
 
 **Next meeting agenda:**
-> Peer assessment page
-> Peer assessment dashboard for instructor
+> 1. Peer assessment (function for student and overview for instructor)
+> 2. New features to add
