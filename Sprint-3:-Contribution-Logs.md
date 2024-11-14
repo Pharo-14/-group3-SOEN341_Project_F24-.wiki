@@ -5,3 +5,13 @@ Tasks and Activities:
 9/11: Create a dashboard for instructors to access the results of the assessment from two different views: summary and detailed view, Backend (3 hours)
 10/11: Improving the instructor dashboard layout to make it more professional and adding more features to the frontend(4 hours)
 Total hours: 8 hours
+
+Mridul Mridul (40279215)
+Tasks and Activities:
+
+Improved the css of the web page to make it look more appealing, aesthetic and professional (3 hours)
+Figured out the way for the student to save their reviews on the dashboard. (3 hours)
+Used the saved data on the dashboard to show the reviews to the instructor on the instructor dashboard in a modal. (3 hours)
+Brainstormed with team members for new features and who will do what. (1 hours)
+
+Total: 10 hours
