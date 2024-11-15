@@ -15,3 +15,12 @@ Tasks and Activities:
 * Brainstormed with team members for new features and who will do what. (1 hours)
 
 Total: 10 hours
+
+
+
+Sitherankan Sinnappu (40264048)
+* Implemented CI/CD pipeline for automated deployments using tools (didn't fully work keeps running for 30 more mins)
+* Developed and enhanced unit test 
+* Helped Paul with the Sprint Planning and the Github improvements
+
+Total: 10 hours
