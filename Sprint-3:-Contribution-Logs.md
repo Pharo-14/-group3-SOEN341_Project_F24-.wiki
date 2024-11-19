@@ -24,3 +24,11 @@ Sitherankan Sinnappu (40264048)
 * Helped Paul with the Sprint Planning and the Github improvements
 
 Total: 10 hours
+
+Hong Phuc Paul Pham
+* Worked on the Sprint Planning (2 hours)
+* Wrote some Users Stories and Tasks (2 hours)
+* Improve Github wiki viewing experience by adding link to Sprint 2 and 3 (1 hour)
+* Updated ReadMe file (1 hour)
+
+Total: 6 hours
