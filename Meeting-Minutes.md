@@ -151,7 +151,7 @@ Youssef began working on the front-end components and David set up the back-end 
 # **<Group3_Sprint3_meeting#2_November-14>**
 ***
 
-**Time:** 7:30 pm- 8:30 pm
+**Time:** 6:30 pm- 8:00 pm
 
 **Date:** November 14, 2024
 
@@ -171,7 +171,7 @@ Youssef began working on the front-end components and David set up the back-end 
 # **<Group3_Sprint4_meeting#1_November-21>**
 ***
 
-**Time:** 7:30 pm- 8:30 pm
+**Time:** 6:30 pm- 7:30 pm
 
 **Date:** November 21, 2024
 
