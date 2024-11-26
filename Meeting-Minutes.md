@@ -144,3 +144,20 @@ Youssef began working on the front-end components and David set up the back-end 
 **Next meeting agenda:**
 > 1. Peer assessment (function for student and overview for instructor)
 > 2. New features to add
+
+**Time:** 7:30 pm- 8:30 pm
+
+**Date:** November 14, 2024
+
+**Chair:** Mridul
+
+**Participants:** Mridul, Youssef, David, Sitherankan, Paul, Aryan
+
+**Discussion items:**
+> 1. Feedback on Peer assessment view: Discussed on the Peer assessment view (summary and detailed)
+> 2. Feedback on new Features implemented: Self-assessment and number of assessment done
+> 3. Issues: Number of assessment done not really a feature and Pipeline not working properly
+
+**Next meeting agenda:**
+> 1. Pipeline
+> 2. New feature to add (beside self-assessment
