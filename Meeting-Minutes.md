@@ -85,7 +85,7 @@ Youssef began working on the front-end components and David set up the back-end 
 > 2. Review the requirements of the next sprint.
 > 3. Revision of previous code as a team to check any improvements that could have been made.
 
-# **<Group3_Sprint1_meeting#3_October-20>**
+# **<Group3_Sprint2_meeting#1_October-20>**
 ***
 
 **Time:** 3:00 pm-4:30 pm
@@ -111,7 +111,7 @@ Youssef began working on the front-end components and David set up the back-end 
 > 1. Assess remaining tasks and ensure completion by the end of the sprint.
 > 2. Review user stories for the upcoming sprint and begin task breakdown.
 
-# **<Group3_Sprint1_meeting#3_October-24>**
+# **<Group3_Sprint2_meeting#2_October-24>**
 ***
 
 **Time:** 6:30 pm-7:30 pm
@@ -129,6 +129,9 @@ Youssef began working on the front-end components and David set up the back-end 
 **Next meeting agenda**:
 > 1. Testing and Debugging:Initiate a focused testing session for any Sprint 1 features needing additional debugging.
 
+# **<Group3_Sprint3_meeting#1_October-31>**
+***
+
 **Time:** 7:30 pm- 8:30 pm
 
 **Date:** October 31, 2024
@@ -144,6 +147,9 @@ Youssef began working on the front-end components and David set up the back-end 
 **Next meeting agenda:**
 > 1. Peer assessment (function for student and overview for instructor)
 > 2. New features to add
+
+# **<Group3_Sprint3_meeting#2_November-14>**
+***
 
 **Time:** 7:30 pm- 8:30 pm
 
@@ -161,3 +167,19 @@ Youssef began working on the front-end components and David set up the back-end 
 **Next meeting agenda:**
 > 1. Pipeline
 > 2. New feature to add (beside self-assessment
+
+# **<Group3_Sprint4_meeting#1_November-21>**
+***
+
+**Time:** 7:30 pm- 8:30 pm
+
+**Date:** November 21, 2024
+
+**Chair:** Mridul
+
+**Participants:** Mridul, Youssef, David, Sitherankan, Paul, Aryan
+
+**Discussion items:**
+> 1. Feedback on new Feature to be implemented: Reminder for assessment
+> 2. Final sprint: Final modification and things to add
+> 3. Testing: Finish testing (pipeline and unit testing) to ensure everything work until the end
