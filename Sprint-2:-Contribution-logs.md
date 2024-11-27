@@ -90,7 +90,7 @@ From Paul backend which brought the database to the instructor dashboard.<br/>
 
 Total Hours: 35 hours 
 
-## Pham Hong Phuc Paul
+## Hong Phuc Paul Pham (40264687)
 **Tasks and Activities :** 
 * **25/10**: - Database access: <br/>
 -Worked on getting access to the database data and display the data on the instructor dashboard <br/>
