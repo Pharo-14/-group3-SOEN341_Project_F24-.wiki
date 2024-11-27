@@ -109,7 +109,7 @@ Total Hours: 35 hours
 -With the better looking instructor dashboard (which will be used from now on and not the prototype), added function to the Create Team button so that it will add a new team to the database <br/>
 -From the view on the students, worked on the team assignment dropdown menu(so that it will show which team they are on and whenever the instructor change the team for that student, it will update the database) <br/>
 
-* **October 30th** - Student dashboard user data: <br/>
+* **30/10** - Student dashboard user data: <br/>
 -Worked on getting the user own team <br/>
 -Worked on getting the teammate of the student that is logged in <br/>
 
