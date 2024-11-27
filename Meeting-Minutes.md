@@ -183,3 +183,4 @@ Youssef began working on the front-end components and David set up the back-end 
 > 1. Feedback on new Feature to be implemented: Reminder for assessment
 > 2. Final sprint: Final modification and things to add
 > 3. Testing: Finish testing (pipeline and unit testing) to ensure everything work until the end
+> 4. Divided the work uniformly for Sprint 4.
