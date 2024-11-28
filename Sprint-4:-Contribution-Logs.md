@@ -22,6 +22,8 @@ Total: 5 hours
 
 ## Paul (40264687)
 **Tasks and Activities:**
+> 1. Completed GitHub User stories and Issues (2h)
+> 2. Cleaned some file and reorganize some file (2h)
+> 3. Made some slides for the presentation (1h)
 
-
-Total:  hours
+Total: 5 hours
