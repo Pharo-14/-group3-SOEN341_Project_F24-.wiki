@@ -1,8 +1,11 @@
+
 ## Youssef (40189020)
 **Tasks and Activities:**
+* Working on the frontend for the instructor dashboard (2 hours)
+* Working on the backend by providing more columns to the table (1 hours)
+* Connecting the backend to the instructor dashboard to provide all the users information in the views(3 hours)
 
-
-Total hours:  hours
+Total hours: 6 hours
 
 ## Mridul (40279215)
 **Tasks and Activities:**
