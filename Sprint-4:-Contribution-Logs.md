@@ -7,6 +7,14 @@
 
 Total hours: 6 hours
 
+## David (40189198)
+**Tasks and Activities:**
+* Working on the frontend & backend for the instructor & student dashboard (3 hours)
+* Adjusting some frontend UI design (1 hours)
+* Organizing code structure and architecture (3 hours)
+
+Total hours: 7 hours
+
 ## Mridul (40279215)
 **Tasks and Activities:**
 * Did the static code analysis, finding problems related to maintainability, readability, efficient and testability. (1 hour)
