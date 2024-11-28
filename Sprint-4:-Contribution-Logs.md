@@ -14,8 +14,11 @@ Total: 5 hours
 
 ## Sitherankan (40264048)
 **Tasks and Activities:**
+> 1. Did acceptance test on GitHub (1 hour)
+> 2. Helped unit test (2 hours)
+> 3. Helped with powerpoint (2 hours)
 
-Total:  hours
+Total: 5 hours
 
 ## Paul (40264687)
 **Tasks and Activities:**
