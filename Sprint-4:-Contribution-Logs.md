@@ -38,3 +38,15 @@ Total: 5 hours
 * Made some slides for the presentation (1h)
 
 Total: 5 hours
+
+
+
+
+## Aryan Aggarwal (40215476)
+### Tasks and Activities:
+- Developed and configured the CI pipeline for the project. (3 hours)
+- Worked on the frontend for the website, including UI enhancements and connecting components. (3 hours)
+- Provided final touch-ups and improvements to the presentation slides. (2 hours)
+
+### Total Hours:
+8 hours
