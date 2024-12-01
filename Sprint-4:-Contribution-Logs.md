@@ -48,5 +48,5 @@ Total: 5 hours
 - Worked on the frontend for the website, including UI enhancements and connecting components. (3 hours)
 - Provided final touch-ups and improvements to the presentation slides. (2 hours)
 
-### Total Hours:
+ Total Hours:
 8 hours
